@@ -17,31 +17,31 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 **Baseline issue:** Vague prompt produced rambling, unstructured 800+ word outputs missing key data points and investment suggestions.  
 **Improvement:** Added role, few-shot examples, strict sections (intro + table + expected vs reality + suggestions), and word limit → concise 300–400 word structured summary with 100% coverage of requested elements and 60% length reduction while boosting accuracy and usability.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/stock-summarization.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/Stock-summarization.pdf)
 
 ### 2. Few-Shot Cold-Weather Survival Guide
 **Baseline issue:** Simple prompt gave short, disorganized paragraph missing prioritized survival basics and clear structure.  
 **Improvement:** Introduced expert role + two diverse few-shot examples + numbered list format constraint → transformed into a clear, prioritized 6-point list with 100% coverage of layering/dryness/extremities/shelter/activity/mistakes, professional yet encouraging tone, and much higher usability/safety value.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/few-shot-survival.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/Few-shot-survival.pdf)
 
 ### 3. Chatbot Q&A Refinement for Customer Support
 **Baseline issue:** Generic prompt resulted in cold, robotic, inconsistent, or incomplete answers without empathy or engagement.  
 **Improvement:** Added friendly role + three few-shot examples + tone rules + length/structure constraints → produced consistently warm, accurate, concise (80–120 words) responses that always acknowledge, answer directly, offer help, and end with a question—improving tone consistency from \~4/10 to \~9/10 and reducing user frustration.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/chatbot-refinement.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/Chatbot-refinement.pdf)
 
 ### 4. Iterative Content Generation – Nightclub Flyer
 **Baseline issue:** Basic prompt created bland, generic, overly long text lacking excitement, specifics, or strong call-to-action.  
 **Improvement:** Used iterative layers (role → event details → structured flyer format: headline + bullets + CTA + urgency) → delivered high-energy, scannable 118-word copy with vivid language, full event details, emojis, and urgency that significantly increased perceived engagement and attendance potential.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/flyer-content.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/Flyer-content.pdf)
 
 ### 5. Competitor Pricing Data Extraction
 **Baseline issue:** Vague prompt produced messy, unstructured, potentially hallucinated price lists without comparison or insights.  
 **Improvement:** Added analyst role + few-shot table examples + strict Markdown table format + accuracy rules + summary/recommendation section → created clean, factual table + insights with zero hallucinations, quick competitor comparison, and actionable pricing suggestions—saving \~70% analysis time.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/pricing-extraction.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/Pricing-extraction.pdf)
 
 ## Contact
 - 📧 Email: [Robpanciroli@gmail.com]  
