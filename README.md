@@ -17,7 +17,7 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 **Baseline issue:** Vague prompt produced rambling, unstructured 800+ word outputs missing key data points and investment suggestions.  
 **Improvement:** Added role, few-shot examples, strict sections (intro + table + expected vs reality + suggestions), and word limit → concise 300–400 word structured summary with 100% coverage of requested elements and 60% length reduction while boosting accuracy and usability.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/blob/main/projects/Stock-summarization.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/projects/Stock-summarization.pdf)
 
 ### 2. Few-Shot Cold-Weather Survival Guide
 **Baseline issue:** Simple prompt gave short, disorganized paragraph missing prioritized survival basics and clear structure.  
