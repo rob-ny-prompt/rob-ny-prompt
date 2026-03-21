@@ -23,25 +23,25 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 **Baseline issue:** Simple prompt gave short, disorganized paragraph missing prioritized survival basics and clear structure.  
 **Improvement:** Introduced expert role + two diverse few-shot examples + numbered list format constraint → transformed into a clear, prioritized 6-point list with 100% coverage of layering/dryness/extremities/shelter/activity/mistakes, professional yet encouraging tone, and much higher usability/safety value.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Projects/Few-shot-survival.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Few-shot-survival.pdf)
 
 ### 3. Chatbot Q&A Refinement for Customer Support
 **Baseline issue:** Generic prompt resulted in cold, robotic, inconsistent, or incomplete answers without empathy or engagement.  
 **Improvement:** Added friendly role + three few-shot examples + tone rules + length/structure constraints → produced consistently warm, accurate, concise (80–120 words) responses that always acknowledge, answer directly, offer help, and end with a question—improving tone consistency from \~4/10 to \~9/10 and reducing user frustration.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Projects/Chatbot-refinement.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Chatbot-refinement.pdf)
 
 ### 4. Iterative Content Generation – Nightclub Flyer
 **Baseline issue:** Basic prompt created bland, generic, overly long text lacking excitement, specifics, or strong call-to-action.  
 **Improvement:** Used iterative layers (role → event details → structured flyer format: headline + bullets + CTA + urgency) → delivered high-energy, scannable 118-word copy with vivid language, full event details, emojis, and urgency that significantly increased perceived engagement and attendance potential.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Projects/Flyer-content.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Flyer-content.pdf)
 
 ### 5. Competitor Pricing Data Extraction
 **Baseline issue:** Vague prompt produced messy, unstructured, potentially hallucinated price lists without comparison or insights.  
 **Improvement:** Added analyst role + few-shot table examples + strict Markdown table format + accuracy rules + summary/recommendation section → created clean, factual table + insights with zero hallucinations, quick competitor comparison, and actionable pricing suggestions—saving \~70% analysis time.
 
-[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Projects/Pricing-extraction.pdf)
+[View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Pricing-extraction.pdf)
 
 ## Contact
 - 📧 Email: [Robpanciroli@gmail.com]  
