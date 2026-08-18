@@ -45,7 +45,6 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 
 ## Contact
 - 📧 Email: [Robpanciroli@gmail.com]  
-- 🔗 Upwork: [your-upwork-profile-link]  
-- 🔗 LinkedIn: [your-linkedin-link]  
+- 🔗 LinkedIn: []  
 
-Built with persistence in NYC | Updated March 2026
+Built with persistence in NY | Updated August 2026
