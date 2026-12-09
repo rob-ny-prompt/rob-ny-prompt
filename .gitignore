@@ -1,0 +1,9 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Generated videos
+Projects/happywan-video/output/
+__pycache__/
+.venv/
