@@ -10,6 +10,7 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 - Summarization & Content Generation  
 - Data Extraction & Competitor Analysis  
 - Role Assignment & Tone Control  
+- AI Image & Video Prompting (text-to-video via API)  
 
 ## Portfolio Projects
 
@@ -42,6 +43,15 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 **Improvement:** Added analyst role + few-shot table examples + strict Markdown table format + accuracy rules + summary/recommendation section → created clean, factual table + insights with zero hallucinations, quick competitor comparison, and actionable pricing suggestions—saving \~70% analysis time.
 
 [View full case study (PDF)](https://github.com/rob-ny-prompt/rob-ny-prompt/blob/main/Pricing-extraction.pdf)
+
+### 6. From Flyer Copy to Video Promo – AI Text-to-Video
+**Goal:** Take the Eclipse Lounge grand-opening campaign from Project 4 beyond text and turn it into a scroll-stopping vertical video for Reels/TikTok/Stories.  
+**Approach:** Rewrote the flyer brief as a shot-by-shot video prompt — establishing shot (neon "ECLIPSE" sign, crowd arriving in Chelsea) → cut inside (dance floor, DJ, confetti, cocktails at a marble bar) → camera direction (smooth push-in), lighting palette (violet & gold), and sound design (bass-heavy house, crowd cheers). Generated with Alibaba's **HappyWan** model via the fal API using a small Python tool I built with cost guardrails.  
+**Result:** A polished 5-second, 9:16 video with synced audio on the **first attempt**, matching every scene beat in the prompt, including legible on-brand signage ("ECLIPSE — GRAND OPENING") — produced in minutes for about $0.50.
+
+<a href="assets/eclipse-lounge-promo.mp4"><img src="assets/eclipse-lounge-promo.gif" alt="Eclipse Lounge grand-opening promo video generated with HappyWan" width="240"></a>
+
+[▶ Watch with sound (MP4)](assets/eclipse-lounge-promo.mp4) · [View the generator code](Projects/happywan-video/)
 
 ## Contact
 - 📧 Email: [Robpanciroli@gmail.com]  
