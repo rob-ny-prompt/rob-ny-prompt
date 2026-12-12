@@ -105,7 +105,7 @@ def main() -> None:
     load_key()
 
     if args.resume:
-        handle = fal_client.SyncRequestHandle.from_request_id(ENDPOINT, args.resume)
+        handle = fal_client.SyncClient().get_handle(ENDPOINT, args.resume)
         request_id = args.resume
         print(f"Resuming request {request_id} (no new charge).")
     else:
