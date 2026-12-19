@@ -11,6 +11,7 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 - Data Extraction & Competitor Analysis  
 - Role Assignment & Tone Control  
 - AI Image & Video Prompting (text-to-video via API)  
+- AI Video Direction (voiceover-led scenes, consistent likeness from reference photos)  
 
 ## Portfolio Projects
 
@@ -52,6 +53,15 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 <a href="assets/eclipse-lounge-promo.mp4"><img src="assets/eclipse-lounge-promo.gif" alt="Eclipse Lounge grand-opening promo video generated with HappyWan" width="240"></a>
 
 [▶ Watch with sound (MP4)](assets/eclipse-lounge-promo.mp4) · [View the generator code](Projects/happywan-video/)
+
+### 7. Channel Intro – Directing AI Video Around My Own Voiceover
+**Goal:** Make a 20-second vertical intro for my YouTube channel that tells my story — 20 years running sheet metal crews in NYC, rebuilding from zero, and now learning AI and building businesses — with me and my dog Milo on screen and looking like ourselves.  
+**Approach:** Recorded the voiceover myself first, then directed Meta's **Muse** to build the video around it instead of the other way around. Gave Muse a set of reference photos of me and Milo so both of us stayed true to life across every scene, and directed four scenes that track the story beat by beat: a rooftop among ductwork with the Manhattan skyline (the trade), a quiet moment with Milo (the reset), a late-night desk with a laptop and dashboards (the rebuild), and a sunlit walk with Milo (the invitation).  
+**Result:** A 20-second, 9:16 intro with on-screen captions and a consistent likeness of me and Milo across four different scenes, outfits and lighting setups.
+
+<a href="assets/rob-intro-muse.mp4"><img src="assets/rob-intro-muse.gif" alt="20-second channel intro directed with Meta Muse around Rob's own voiceover" width="200"></a>
+
+[▶ Watch with sound (MP4)](assets/rob-intro-muse.mp4)
 
 ## Contact
 - 📧 Email: [Robpanciroli@gmail.com]  
