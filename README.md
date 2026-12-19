@@ -55,7 +55,7 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 [▶ Watch with sound (MP4)](assets/eclipse-lounge-promo.mp4) · [View the generator code](Projects/happywan-video/)
 
 ### 7. Channel Intro – Directing AI Video Around My Own Voiceover
-**Goal:** Make a 20-second vertical intro for my YouTube channel that tells my story — 20 years running sheet metal crews in NYC, rebuilding from zero, and now learning AI and building businesses — with me and my dog Milo on screen and looking like ourselves.  
+**Goal:** Make a 20-second vertical intro for my YouTube channel, **Rebuilding with Rob**, that tells my story — 20 years running sheet metal crews in NYC, rebuilding from zero, and now learning AI and building businesses — with me and my dog Milo on screen and looking like ourselves.  
 **Approach:** Recorded the voiceover myself first, then directed Meta's **Muse** to build the video around it instead of the other way around. Gave Muse numerous images of me and my dog as references so both of us stayed true to life across every scene, and directed four scenes that track the story beat by beat: a rooftop among ductwork with the Manhattan skyline (the trade), a quiet moment with my dog (the reset), a late-night desk with a laptop and dashboards (the rebuild), and a sunlit walk with my dog (the invitation).  
 **Result:** A 20-second, 9:16 intro with on-screen captions and a consistent likeness of me and my dog across four different scenes, outfits and lighting setups.
 
