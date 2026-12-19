@@ -50,18 +50,18 @@ Specializing in precise, high-impact prompting for summarization, few-shot techn
 **Approach:** Rewrote the flyer brief as a shot-by-shot video prompt — establishing shot (neon "ECLIPSE" sign, crowd arriving in Chelsea) → cut inside (dance floor, DJ, confetti, cocktails at a marble bar) → camera direction (smooth push-in), lighting palette (violet & gold), and sound design (bass-heavy house, crowd cheers). Generated with Alibaba's **HappyWan** model via the fal API using a small Python tool I built with cost guardrails.  
 **Result:** A polished 5-second, 9:16 video with synced audio on the **first attempt**, matching every scene beat in the prompt, including legible on-brand signage ("ECLIPSE — GRAND OPENING") — produced in minutes for about $0.50.
 
-<a href="assets/eclipse-lounge-promo.mp4"><img src="assets/eclipse-lounge-promo.gif" alt="Eclipse Lounge grand-opening promo video generated with HappyWan" width="240"></a>
+<a href="https://rob-ny-prompt.github.io/rob-ny-prompt/watch/eclipse-promo.html"><img src="assets/eclipse-lounge-promo.gif" alt="Eclipse Lounge grand-opening promo video generated with HappyWan" width="240"></a>
 
-[▶ Watch with sound (MP4)](assets/eclipse-lounge-promo.mp4) · [View the generator code](Projects/happywan-video/)
+[▶ Watch with sound](https://rob-ny-prompt.github.io/rob-ny-prompt/watch/eclipse-promo.html) · [View the generator code](Projects/happywan-video/)
 
 ### 7. Channel Intro – Directing AI Video Around My Own Voiceover
 **Goal:** Make a 20-second vertical intro for my YouTube channel, **Rebuilding with Rob**, that tells my story — 20 years running sheet metal crews in NYC, rebuilding from zero, and now learning AI and building businesses — with me and my dog Milo on screen and looking like ourselves.  
 **Approach:** Recorded the voiceover myself first, then directed Meta's **Muse** to build the video around it instead of the other way around. Gave Muse numerous images of me and my dog as references so both of us stayed true to life across every scene, and directed four scenes that track the story beat by beat: a rooftop among ductwork with the Manhattan skyline (the trade), a quiet moment with my dog (the reset), a late-night desk with a laptop and dashboards (the rebuild), and a sunlit walk with my dog (the invitation).  
 **Result:** A 20-second, 9:16 intro with on-screen captions and a consistent likeness of me and my dog across four different scenes, outfits and lighting setups.
 
-<a href="assets/rob-intro-muse.mp4"><img src="assets/rob-intro-muse.gif" alt="20-second channel intro directed with Meta Muse around Rob's own voiceover" width="200"></a>
+<a href="https://rob-ny-prompt.github.io/rob-ny-prompt/watch/channel-intro.html"><img src="assets/rob-intro-muse.gif" alt="20-second channel intro directed with Meta Muse around Rob's own voiceover" width="200"></a>
 
-[▶ Watch with sound (MP4)](assets/rob-intro-muse.mp4)
+[▶ Watch with sound](https://rob-ny-prompt.github.io/rob-ny-prompt/watch/channel-intro.html)
 
 ## Contact
 - 📧 Email: [Robpanciroli@gmail.com]  
